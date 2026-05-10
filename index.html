@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Turismo na França</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background-color:#f4f4f4;
+      color:#222;
+      line-height:1.7;
+    }
+
+    header{
+      height:100vh;
+      background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+
+    .header-content{
+      background:rgba(0,0,0,0.55);
+      padding:40px;
+      border-radius:20px;
+    }
+
+    .header-content h1{
+      font-size:60px;
+      margin-bottom:10px;
+    }
+
+    .header-content p{
+      font-size:22px;
+    }
+
+    section{
+      padding:60px 10%;
+    }
+
+    h2{
+      font-size:38px;
+      margin-bottom:20px;
+      color:#1e3a8a;
+    }
+
+    .card{
+      background:white;
+      margin-top:30px;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .card img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card-content h3{
+      font-size:30px;
+      margin-bottom:15px;
+      color:#111827;
+    }
+
+    .card-content p{
+      font-size:18px;
+    }
+
+    .foods{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:25px;
+      margin-top:30px;
+    }
+
+    .food-box{
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .food-box:hover{
+      transform:translateY(-5px);
+    }
+
+    .food-box img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .food-box h3{
+      padding:15px;
+      font-size:24px;
+    }
+
+    .food-box p{
+      padding:0 15px 20px;
+    }
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    .flag{
+      font-size:50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div class="flag">🇫🇷</div>
+      <h1>Turismo na França</h1>
+      <p>Conheça um dos países mais visitados do mundo</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Sobre a França</h2>
+
+    <p>
+      A França é um país localizado na Europa e é conhecida mundialmente
+      por sua cultura, história, arte, moda e gastronomia. Todos os anos,
+      milhões de turistas visitam o país para conhecer monumentos famosos,
+      experimentar comidas típicas e viver experiências únicas.
+    </p>
+
+    <p style="margin-top:20px;">
+      A capital francesa, Paris, é considerada uma das cidades mais bonitas
+      do mundo. Além disso, a França possui praias, castelos, montanhas,
+      museus e cidades históricas que encantam visitantes de todas as idades.
+    </p>
+  </section>
+
+  <section>
+    <h2>Principais Pontos Turísticos</h2>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f" alt="Torre Eiffel">
+
+      <div class="card-content">
+        <h3>Torre Eiffel</h3>
+
+        <p>
+          A Torre Eiffel é o maior símbolo da França e fica localizada em Paris.
+          Ela foi construída em 1889 e recebe milhões de visitantes todos os anos.
+          Durante a noite, a torre fica iluminada e deixa a cidade ainda mais bonita.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1565099824688-e93eb20fe622" alt="Museu do Louvre">
+
+      <div class="card-content">
+        <h3>Museu do Louvre</h3>
+
+        <p>
+          O Museu do Louvre é um dos museus mais famosos do planeta.
+          Ele possui obras históricas importantes, incluindo a pintura
+          Mona Lisa, de Leonardo da Vinci.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60f" alt="Paris">
+
+      <div class="card-content">
+        <h3>Paris</h3>
+
+        <p>
+          Paris é conhecida como a Cidade Luz. A cidade possui ruas charmosas,
+          cafés famosos, lojas de luxo e diversos monumentos históricos.
+          É um destino muito procurado por turistas e casais.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Gastronomia Francesa</h2>
+
+    <p>
+      A culinária francesa é considerada uma das melhores do mundo.
+      Os pratos possuem sabores sofisticados e fazem parte da cultura do país.
+    </p>
+
+    <div class="foods">
+
+      <div class="food-box">
+        <img src="https://images.unsplash.com/photo-1555507036-ab794f4afe5b" alt="Croissant">
+
+        <h3>Croissant</h3>
+
+        <p>
+          O croissant é um pão folhado muito famoso na França.
+          Ele é consumido principalmente no café da manhã.
+        </p>
+      </div>
+
+      <div class="food-box">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Macaron">
+
+        <h3>Macaron</h3>
+
+        <p>
+          O macaron é um doce colorido e delicado muito conhecido
+          nas confeitarias francesas.
+        </p>
+      </div>
+
+      <div class="food-box">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="Comida Francesa">
+
+        <h3>Pratos Tradicionais</h3>
+
+        <p>
+          A França também é famosa pelos seus queijos, vinhos
+          e pratos sofisticados servidos em restaurantes.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Cultura Francesa</h2>
+
+    <p>
+      A França possui uma grande influência cultural no mundo.
+      O país é conhecido pela moda, cinema, literatura e arte.
+      Muitas marcas famosas nasceram na França e Paris é considerada
+      uma das capitais da moda mundial.
+    </p>
+
+    <p style="margin-top:20px;">
+      Além disso, o país realiza festivais, exposições e eventos culturais
+      importantes durante o ano inteiro.
+    </p>
+  </section>
+
+  <section>
+    <h2>Conclusão</h2>
+
+    <p>
+      A França é um destino turístico incrível que reúne beleza,
+      história, cultura e gastronomia. Seja para visitar a Torre Eiffel,
+      conhecer museus famosos ou experimentar comidas típicas,
+      viajar para a França pode ser uma experiência inesquecível.
+    </p>
+  </section>
+
+  <footer>
+    <p>Site sobre Turismo na França 🇫🇷</p>
+    <p>Desenvolvido em HTML e CSS</p>
+  </footer>
+
+</body>
+</html>
